@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emmanuel Dupont-Jubien – Colorist</title>
+<meta name="description" content="Colorist and editor for independent film, music video and short-form work. Available remotely.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<header class="top">
+  <a class="mark" href="#top">Emmanuel Dupont-Jubien</a>
+  <nav aria-label="Main">
+    <a href="#reel">Reel</a>
+    <a href="#compare">Before and after</a>
+    <a href="#stills">Stills</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="intro" id="reel">
+    <h1>Color grading for independent film and music video</h1>
+    <p>Remote grading, with a revision round included in every project.</p>
+
+    <div class="reel">
+      <!-- REEL: delete the placeholder div below and paste your Vimeo embed here, for example:
+      <iframe src="https://player.vimeo.com/video/YOUR_VIDEO_ID" title="Showreel" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+      -->
+      <div class="reel-placeholder">
+        <p>Your reel goes here</p>
+        <small>Replace this block with your Vimeo embed. See the README.</small>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <h2>Before and after</h2>
+    <p class="note">Drag the slider to compare the original footage with the grade.</p>
+    <div class="pair">
+      <figure>
+        <div class="compare">
+          <img class="after" src="images/after-1.svg" alt="Graded frame" width="1200" height="800">
+          <img class="before" src="images/before-1.svg" alt="Original frame" width="1200" height="800">
+          <span class="chip l">Before</span><span class="chip r">After</span>
+          <span class="line"></span>
+          <input type="range" min="0" max="100" value="50" aria-label="Compare before and after, example 1">
+        </div>
+        <figcaption>Project title, shot type</figcaption>
+      </figure>
+      <figure>
+        <div class="compare">
+          <img class="after" src="images/after-2.svg" alt="Graded frame" width="1200" height="800">
+          <img class="before" src="images/before-2.svg" alt="Original frame" width="1200" height="800">
+          <span class="chip l">Before</span><span class="chip r">After</span>
+          <span class="line"></span>
+          <input type="range" min="0" max="100" value="50" aria-label="Compare before and after, example 2">
+        </div>
+        <figcaption>Project title, shot type</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="stills">
+    <h2>Stills</h2>
+    <div class="stills">
+      <button type="button"><img src="images/still-1.svg" alt="Still 1" width="800" height="1000"></button>
+      <button type="button"><img src="images/still-2.svg" alt="Still 2" width="1000" height="700"></button>
+      <button type="button"><img src="images/still-3.svg" alt="Still 3" width="800" height="800"></button>
+      <button type="button"><img src="images/still-4.svg" alt="Still 4" width="700" height="1000"></button>
+      <button type="button"><img src="images/still-5.svg" alt="Still 5" width="1000" height="680"></button>
+      <button type="button"><img src="images/still-6.svg" alt="Still 6" width="800" height="1100"></button>
+      <button type="button"><img src="images/still-7.svg" alt="Still 7" width="1000" height="750"></button>
+      <button type="button"><img src="images/still-8.svg" alt="Still 8" width="800" height="900"></button>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2>Services</h2>
+    <dl>
+      <div><dt>Color grading</dt><dd>Shorts, music videos, commercials and documentary. Shot matching, look development and delivery in the formats you need.</dd></div>
+      <div><dt>Editing</dt><dd>Story-led editing for films and music videos, with attention to pacing and sound.</dd></div>
+      <div><dt>Videography and photography</dt><dd>Shooting for projects where I also grade, so the image is planned from the start.</dd></div>
+    </dl>
+    <p class="note">Every project includes one revision round. Email me for a quote.</p>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I’m a colorist and editor focused on cinema. I grade to support the story: shots that match across a scene and a look that fits the film rather than a preset. I work remotely and send reviewable files, so you can give notes from anywhere.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><a href="mailto:your@email.com">your@email.com</a></p>
+    <p><a href="#">vimeo.com/yourname</a> &nbsp; <a href="#">instagram.com/yourname</a></p>
+  </section>
+</main>
+
+<footer>© 2026 Emmanuel Dupont-Jubien</footer>
+
+<dialog id="lightbox" aria-label="Image viewer">
+  <button type="button" class="lb-close" aria-label="Close">Close</button>
+  <button type="button" class="lb-prev" aria-label="Previous image">‹</button>
+  <img alt="">
+  <button type="button" class="lb-next" aria-label="Next image">›</button>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>

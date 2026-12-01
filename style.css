@@ -1,0 +1,53 @@
+:root{--ink:#1a1a1a;--muted:#6b6b6b;--line:#e8e8e6;--bg:#fff;--serif:"Newsreader",Georgia,serif;--sans:"Hanken Grotesk",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 var(--sans)}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.top{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:.9rem clamp(1rem,4vw,3rem);background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.mark{font:500 1.25rem/1 var(--serif);text-decoration:none}
+nav{display:flex;gap:1.4rem;flex-wrap:wrap;font-size:.95rem}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--ink)}
+main,footer{max-width:1080px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+section{padding:4.5rem 0 0}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;margin:0 0 .75rem}
+h1{font-size:clamp(2.2rem,5.5vw,3.6rem);line-height:1.08;max-width:18ch}
+h2{font-size:clamp(1.6rem,3vw,2.1rem)}
+.intro{padding-top:3.5rem}
+.intro>p,.note{color:var(--muted);max-width:60ch;margin:0 0 1.5rem}
+.reel{aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#f3f3f1}
+.reel iframe{width:100%;height:100%;border:0;display:block}
+.reel-placeholder{height:100%;display:grid;place-content:center;text-align:center;gap:.3rem;color:var(--muted);padding:1rem;border:1px dashed #c9c9c5;border-radius:6px}
+.reel-placeholder p{margin:0;font:400 1.4rem var(--serif);color:var(--ink)}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:1.5rem}
+figure{margin:0}
+figcaption{margin-top:.5rem;font-size:.9rem;color:var(--muted)}
+.compare{position:relative;--pos:50%;aspect-ratio:3/2;overflow:hidden;border-radius:6px;background:#eee}
+.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.compare .before{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.compare .line{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;margin-left:-1px;background:#fff;pointer-events:none;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.compare .line::after{content:"";position:absolute;top:50%;left:50%;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.3)}
+.compare input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.compare:has(input:focus-visible){outline:2px solid var(--ink);outline-offset:3px}
+.chip{position:absolute;top:.7rem;padding:.15rem .6rem;border-radius:99px;background:rgba(255,255,255,.9);font-size:.8rem;pointer-events:none}
+.chip.l{left:.7rem}.chip.r{right:.7rem}
+.stills{columns:3 260px;column-gap:14px}
+.stills button{display:block;width:100%;margin:0 0 14px;padding:0;border:0;background:none;cursor:zoom-in;break-inside:avoid;border-radius:6px;overflow:hidden}
+.stills img{display:block;width:100%;height:auto}
+dl{margin:0 0 1.2rem}
+dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:.5rem 2rem;padding:1.1rem 0;border-top:1px solid var(--line)}
+dl div:last-child{border-bottom:1px solid var(--line)}
+dt{font:500 1.2rem var(--serif)}
+dd{margin:0;color:var(--muted)}
+#about p,#contact p{max-width:62ch;margin:0 0 .6rem}
+footer{padding-top:5rem;padding-bottom:2.5rem;color:var(--muted);font-size:.9rem}
+dialog{border:0;padding:0;margin:0;max-width:none;max-height:none;width:100vw;height:100vh;background:rgba(255,255,255,.97)}
+dialog[open]{display:flex;align-items:center;justify-content:center}
+dialog img{max-width:min(88vw,1400px);max-height:86vh;border-radius:6px}
+dialog button{position:absolute;border:0;background:none;font:inherit;cursor:pointer;color:var(--ink)}
+.lb-close{top:1rem;right:1.2rem;padding:.5rem}
+.lb-prev,.lb-next{top:50%;font-size:2.4rem;padding:.5rem 1rem;transform:translateY(-50%)}
+.lb-prev{left:.5rem}.lb-next{right:.5rem}
+@media (max-width:640px){dl div{grid-template-columns:1fr}section{padding-top:3.5rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
